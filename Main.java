@@ -8,25 +8,26 @@ public class Main {
     World world = new World(300,300);
    
      
-    // Turtle yertle = new Turtle(world);
+    Turtle yertle = new Turtle(world);
     // // Add your code here
-    // yertle.forward();
+    yertle.forward();
     // yertle.turnRight();
     // yertle.forward();
 
   
     // //world.setVisible(true);
 
-    // World world2 = new World(true);
+    World world2 = new World(true);
    
      
-    // Turtle yertle2 = new Turtle(world2);
+    Turtle yertle2 = new Turtle(world2);
     // // Add your code here
     // yertle2.forward();
-    // yertle2.turnRight();
-    // yertle2.forward();
+    yertle2.turnRight();
+    yertle2.forward();
 
   
-    //world.setVisible(true);
+    World world3 = new World(400,500);
+
   }
 }
