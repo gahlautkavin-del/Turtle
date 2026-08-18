@@ -686,6 +686,40 @@ public class SimpleTurtle
     g.drawString(this.toString(),xPos + (int) (width/2),yPos);
   }
   
+  public void polygon(int sides, int size, SimpleTurtle turtle) {
+    for (int i = 0; i < sides; i ++) {
+      turtle.forward(size);
+      turtle.turn(360/(double)sides);
+    }
+
+  }
+
+  public void square(int size, SimpleTurtle turtle) {
+      int i;
+      for (i = 0; i < 4; i++) {
+      turtle.forward(size);
+      turtle.turnRight();
+    }
+  }
+
+  public void asterix(int size, int prongs, SimpleTurtle turtle) {
+      int i;
+      for (i = 0; i < prongs; i++) {
+      turtle.forward(size);
+      turtle.backward(size);
+      turtle.turn(360/(double)prongs);
+    }
+
+  }
+
+  public void circle(int circumference, SimpleTurtle turtle) {
+      int i;
+      for (i = 0; i < 360; i++){
+        turtle.forward(circumference/360);
+        turtle.turn(1);
+      }
+  }
+
   /**
    * Method to return a string with informaiton 
    * about this turtle
